@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Tahoma", sans-serif;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 64px;
+}
+
+h2{
+    color: blue;
+}
+
+header{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 16px 32px;
+
+    .nav{
+        display: flex;
+        align-items: center;
+    }
+
+    .home{
+        color: blue;
+        text-decoration: none;
+    }
+    .about,.projects,.more{
+        color: #333;
+        text-decoration: none;
+    }
+    .about:hover,
+    .projects:hover,
+    .more:hover{
+        color: blue;
+        text-decoration: none;
+    }
+
+    button{
+        background-color: blue;
+        padding: 8px;
+        width: 6rem;
+        height: 2rem;
+        border-radius: 6px;
+        border-style: none;
+    }
+    .button{
+        color: #fff;
+        text-decoration: none;
+    }
+}
+

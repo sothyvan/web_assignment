@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+.head,.nav,.foot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+.head{
+    background-color:chartreuse;
+}
+.nav{
+    background-color: aqua;
+}
+.foot{
+    background-color: blueviolet;
+}
+.body{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    background-color: chocolate;
+    gap: 10px;
+}
+.sidebar{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    flex: 1;
+    padding: 12px;
+}
+.content{
+    background-color: crimson;
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 16px;
+
+    .box{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+
+        .item{
+            background-color: #fff;
+            padding: 30px;
+        }
+    }
+}
